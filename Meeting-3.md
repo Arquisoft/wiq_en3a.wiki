@@ -19,7 +19,9 @@
 
 * We have decided to have a new database in order to store the wikidata questions. As we cannot do too many requests to wikidata at the same time, this database will act as a 'stack' that will store the questions, and whenever new questions are required, they will be retrieved from this stack. Then, while the user is answering these questions retrieved, new questions will be requested.
 
-* Sergio Truébano did the deployment of the applications with the teacher (Pablo González)
+* Sergio Truébano did the deployment of the application with the teacher (Pablo González). 
+
+* We decided the part that each of us have to do for the next session.
 
 ## Tasks to be done for the next meeting
 
