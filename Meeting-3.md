@@ -6,13 +6,13 @@
 
 ## Participants
 
-Sergio Truébano Robles 
-Pedro Limeres Granado 
-Alberto Guerra Rodas 
-Ángel Macías Rodríguez 
-Rita Fernández-Catuxo Ortiz 
-Vira Terletska 
-Sergio Llenderrozos Piñera
+* Sergio Truébano Robles 
+* Pedro Limeres Granado 
+* Alberto Guerra Rodas 
+* Ángel Macías Rodríguez 
+* Rita Fernández-Catuxo Ortiz 
+* Vira Terletska 
+* Sergio Llenderrozos Piñera
 
 
 ## New decissions taken and 
