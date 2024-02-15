@@ -15,7 +15,7 @@
 * Sergio Llenderrozos Piñera
 
 
-## New decissions taken and 
+## New decissions taken and activities done
 
 * We have decided to have a new database in order to store the wikidata questions. As we cannot do too many requests to wikidata at the same time, this database will act as a 'stack' that will store the questions, and whenever new questions are required, they will be retrieved from this stack. Then, while the user is answering these questions retrieved, new questions will be requested.
 
