@@ -6,7 +6,7 @@
 
 
 ## Participants
-***
+**
 
 Sergio Truébano Robles 
 Pedro Limeres Granado 
