@@ -16,7 +16,7 @@
 
 ## New decissions taken and activities done
 
-* We have decided to use React instead of Svelte for the fron-end
+* We have decided to use React instead of Svelte for the front-end
 
 * We are revising the diagrams of the different sections of the docs, as some of us couldn't see some of them
 
