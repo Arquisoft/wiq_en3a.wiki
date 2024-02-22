@@ -34,7 +34,7 @@
 
 ## Tasks to be done for the next meeting
 
-Start coding and arranging common interfaces for communicating everything.
+Arranging common interfaces for communicating everything and trying to retrieve information from wikidata.
 
 ![meeting5_general_view](https://github.com/Arquisoft/wiq_en3a/assets/124297960/f3c8b47a-e34e-4ded-8cb9-1dbed8d3ee23)
 ![meeting5_model](https://github.com/Arquisoft/wiq_en3a/assets/124297960/6e360582-3368-40cc-8174-b6309ec3897c)
