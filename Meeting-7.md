@@ -14,9 +14,9 @@ We also took a look to de code of the proyect and tried some basic things with N
 * Organize in /models /controllers /services and index
 
 * userservice
-1. add the new fields to user-model.js
-2. retrieve all the users from the database
-3. add a user to the database
+> 1. add the new fields to user-model.js
+> 2. retrieve all the users from the database
+> 3. add a user to the database
 
 * Create the questionsservice
 * Create user api
