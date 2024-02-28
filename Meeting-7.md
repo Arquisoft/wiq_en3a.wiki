@@ -1,5 +1,5 @@
-# Date: 25/02/2024 -> 12:00 - 13:45
-# Date: 28/02/2024 -> 16:30
+Date: 25/02/2024 -> 12:00 - 13:45
+Date: 28/02/2024 -> 16:30
 
 # Participants 🧑‍🦲 
 * Rita Fernández-Catuxo Ortiz
@@ -21,5 +21,3 @@ We also took a look to de code of the proyect and tried some basic things with N
 * Create the questionsservice
 * Create user api
 * Create question api
-
-- 
