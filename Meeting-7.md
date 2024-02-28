@@ -1,7 +1,7 @@
 Date: 25/02/2024 -> 12:00 - 13:45
 Date: 28/02/2024 -> 16:30
 
-# Participants 🧑‍🦲 
+# Participants 👱‍♀️👱‍♀️ 
 * Rita Fernández-Catuxo Ortiz
 * Vira Terletska
 
