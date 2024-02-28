@@ -6,18 +6,16 @@ Date: 28/02/2024 -> 16:30
 * Vira Terletska
 
 # Activities done
-The purpose of this meeting was to created an account in MongoDB and learn how it works. We created a cluster for the databases and interact with them.
+The purpose of this meeting was to create an account in MongoDB and learn how it works. We created a cluster for the database and interact with it.
 We also took a look to de code of the proyect and tried some basic things with Node.js and MongoDB.
 
 # Tasks to be done 
 
-* Organize in /models /controllers /services and index
+* Organize in /models /controllers /services and index -> Rita
 
 * userservice
-> 1. add the new fields to user-model.js
-> 2. retrieve all the users from the database
-> 3. add a user to the database
+> 1. add the new fields to user-model.js -> Vira
+> 2. retrieve all the users from the database -> Rita
+> 3. add a user to the database -> Vira
 
-* Create the questionsservice
-* Create user api
-* Create question api
+* Create user api -> Rita
