@@ -5,11 +5,11 @@ Date: 28/02/2024 -> 16:30
 * Rita Fernández-Catuxo Ortiz
 * Vira Terletska
 
-# Activities done
+# Activities done ✔️
 The purpose of this meeting was to create an account in MongoDB and learn how it works. We created a cluster for the database and interact with it.
 We also took a look to de code of the proyect and tried some basic things with Node.js and MongoDB.
 
-# Tasks to be done 
+# Tasks to be done  
 
 * Organize in /models /controllers /services and index -> Rita
 
