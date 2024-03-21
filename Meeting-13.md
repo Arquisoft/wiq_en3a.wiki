@@ -1,4 +1,4 @@
-# Date: 22/02/2024 -> 17:30-19:30
+# Date: 21/03/2024 -> 16:30-20:30
 
 # Participants 🧑‍🦲 
 * Sergio Truébano Robles
