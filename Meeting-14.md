@@ -24,3 +24,4 @@ During the metting, we have decided to separate the API into two, one for WikiDa
 * Recover the user password: Rita Fernández-Catuxo and Vira Terletska
 * Update documentation: all of us
 * Clean a bit the repository: all of us
+* Generate self reports: all of us
