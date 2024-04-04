@@ -16,6 +16,7 @@ During the metting, we have decided to separate the API into two, one for WikiDa
 
 # Tasks to be done :pencil:
 * Merge e2e test: Pedro Limeres 
+* Delete .Net Gateway: Sergio Llenderrozo
 * Separate API and release: Sergio Llenderrozos, Pedro Limeres and Sergio Truebano
 * Make the Wikidata OpenAPI: Sergio Llenderrozos, Pedro Limeres and Sergio Truebano
 * Make Wikidata Tests: Sergio Llenderrozos, Pedro Limeres and Sergio Truebano
@@ -23,5 +24,6 @@ During the metting, we have decided to separate the API into two, one for WikiDa
 * Make the timer friendlier in the frontend: Alberto Guerra and Ángel Macías
 * Recover the user password: Rita Fernández-Catuxo and Vira Terletska
 * Update documentation: all of us
+* Update README: all of us
 * Clean a bit the repository: all of us
 * Generate self reports: all of us
