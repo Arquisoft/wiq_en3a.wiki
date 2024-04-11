@@ -19,7 +19,7 @@ Also, Sergio Truébano y Sergio Llenderrozos fixed the e2e tests and the continu
 # Tasks to be done :pencil:
 
 -- Documentation
-* Update readme (add a link to the openAPI documentation) ->
+* Update readme (add a link to the openAPI documentation)
 * Put better examples in the openAPI -> Pedro and Sergio Truébano
 * Link openAPI to Apis -> Pedro, Alberto and Sergio Truébano
 
@@ -27,7 +27,7 @@ Also, Sergio Truébano y Sergio Llenderrozos fixed the e2e tests and the continu
 * New statistics page (put them in another page) -> Rita and Vira
 * New leader board page (A new page with all the users ranked by its statistics) -> Rita and Vira
 * Fix the time bar -> Angel
-* Change the title, the logo and the port of the app -> Alberto
+* Change the title, the logo and the port of the app -> Alberto and Angel
 * Review after game -> Ángel and Sergio Llenderrozos
 
 -- Tests improvements
