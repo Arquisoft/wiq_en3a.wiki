@@ -21,16 +21,15 @@ Also, Sergio Truébano y Sergio Llenderrozos fixed the e2e tests and the continu
 -- Documentation
 * Update readme (add a link to the openAPI documentation)
 * Put better examples in the openAPI -> Pedro and Sergio Truébano
-* Link openAPI to Apis -> Pedro, Alberto and Sergio Truébano
+* Link openAPI to Apis -> Pedro and Sergio Truébano
 
 -- Webapp improvements
 * New statistics page (put them in another page) -> Rita and Vira
-* New leader board page (A new page with all the users ranked by its statistics) -> Rita and Vira
+* New leader board page (a new page with all the users ranked by its statistics) -> Rita and Vira
 * Fix the time bar -> Angel
 * Change the title, the logo and the port of the app -> Alberto and Angel
 * Review after game -> Ángel and Sergio Llenderrozos
 
 -- Tests improvements
 * Improve user management tests (don't use real database)-> Rita
-* Fix e2e tests -> Pedro
-* load tests
+* Load tests
