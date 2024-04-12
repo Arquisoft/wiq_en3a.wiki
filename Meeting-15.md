@@ -1,5 +1,5 @@
 
-Date: 11/04/2024 Time: 12:45-14:00 Writer: Rita Fernández-Catuxo Ortiz
+**Date**: 11/04/2024 **Time**: 12:45-14:00 **Writer**: Rita Fernández-Catuxo Ortiz
 
 # Participants  🧑🏼‍🤝‍🧑🏼 :
 * Sergio Truébano Robles
