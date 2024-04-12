@@ -33,4 +33,5 @@ Also, Sergio Truébano y Sergio Llenderrozos fixed the e2e tests and the continu
 
 -- Tests improvements
 * Improve user management tests (don't use real database)-> Rita
+* Fix get request mocking error at gateway test
 * Load tests
