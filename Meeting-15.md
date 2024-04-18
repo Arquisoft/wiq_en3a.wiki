@@ -26,7 +26,7 @@ Also, Sergio Truébano y Sergio Llenderrozos fixed the e2e tests and the continu
 
 -- Webapp improvements
 * New statistics page (put them in another page) -> Rita and Vira
-* New leader board page (a new page with all the users ranked by its statistics) -> Rita and Vira
+* New leader board page (a new page with all the users ranked by its statistics) -> Rita
 * Fix the time bar -> Angel
 * Change the title, the logo and the port of the app -> Alberto and Angel
 * Review after game -> Ángel and Sergio Llenderrozos
