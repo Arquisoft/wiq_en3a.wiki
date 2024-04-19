@@ -1,4 +1,4 @@
-# Date: 04/04/2024 -> 12:30-14:00
+# Date: 04/04/2024 -> 12:30-14:00 Writer: Sergio Llenderrozos Piñera
 
 # Participants  🧑🏼‍🤝‍🧑🏼 :
 * Sergio Truébano Robles
