@@ -4,7 +4,7 @@
 
 | Developers | UOs | Github accounts |
 |-------------|-------------|-------------|
-| Sergio Truébano Robles      | UO289930      | [Dato 3](https://github.com/UO289930)      |
+| Sergio Truébano Robles      | UO289930      | https://github.com/UO289930) |
 | Alberto Guerra Rodas | UO282421 | https://github.com/Alberto-Guerra |
 | Pedro Limeres Granado | UO282763 | https://github.com/plg22 |
 | Rita Fernández-Catuxo Ortiz | UO284185 | https://github.com/ritacatuxo |
