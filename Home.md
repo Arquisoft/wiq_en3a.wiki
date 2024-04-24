@@ -1,6 +1,6 @@
 # Welcome to the wiq_en3a wiki!
 
-![Saber y ganar con pinguinos](https://github.com/Arquisoft/wiq_en3a/assets/87928858/a5600ab9-7b6c-4b28-b099-ec31a37d8c2c)
+![Saber y ganar con pinguinos](https://github.com/Arquisoft/wiq_en3a/assets/87928858/a6e23893-5f61-4693-aebe-8336b38ee8da)
 
 
 # Team developers:
