@@ -15,5 +15,5 @@
 |===
 
 
-[![uo284185](https://github.com/ritacatuxo)](https://github.com/ritacatuxo)
+[![uo284185](https://github.com/ritacatuxo)]
 
