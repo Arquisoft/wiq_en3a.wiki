@@ -25,7 +25,7 @@
 | 25/02/2024 | [Extra Meeting 7](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-7) |
 | 29/02/2024 | [Meeting 8](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-8) |
 | 07/03/2024 | [Meeting 9](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-9) |
-| 07/03/2024 | [Extra Meeting 10](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-10) |
+| 07/03/2024 | [Extra Meeting 10](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-10:-Wikidata-enhacement) |
 | 14/03/2024 | [Meeting 11](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-11) |
 | 21/03/2024 | [Meeting 12](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-12) |
 | 21/03/2024 | [Extra Meeting 13](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-13) |
