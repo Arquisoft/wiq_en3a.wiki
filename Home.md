@@ -13,5 +13,8 @@
 | Ángel Macías Rodríguez | UO289362 | https://github.com/AMR3112 |
 
 
-
+# Meeting minutes
+| Date | Minutes | 
+|-------------|-------------|
+| 01/02/2024 | [Meeting 1](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-1) | 
 
