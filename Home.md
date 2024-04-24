@@ -1,17 +1,21 @@
 # Welcome to the wiq_en3a wiki!
 
+| Encabezado 1 | Encabezado 2 | Encabezado 3 |
+|-------------|-------------|-------------|
+| Dato 1      | Dato 2      | Dato 3      |
+| Dato 4      | Dato 5      | Dato 6      |
 
 # Team developers:
 [cols="1,1,1" options="header"]
 |===
 | **Developers** | **UOs** | **Output**
-| Sergio Truébano Robles  | UO289930 | The display of a page of the application with the questions and statistics.
-| Alberto Guerra Rodas| UO282421 | Retrieves the information that the application requires.
-| Pedro Limeres Granado | UO282763 | These generated questions are sent to the application.
-| Rita Fernández-Catuxo Ortiz | UO284185 | Returns the necessary information to formulate the question.
+| Sergio Truébano Robles  | UO289930 | 
+| Alberto Guerra Rodas| UO282421 | 
+| Pedro Limeres Granado | UO282763 | 
+| Rita Fernández-Catuxo Ortiz | UO284185 | 
 | Sergio Llenderrozos Piñera | UO283367 | (https://github.com/sergiollende)
-| Vira Terletska | UO305097 | Returns the necessary information to formulate the question.
-| Ángel Macías Rodríguez | UO289362 | Returns the necessary information to formulate the question.
+| Vira Terletska | UO305097 | 
+| Ángel Macías Rodríguez | UO289362 | 
 |===
 
 
