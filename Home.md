@@ -16,5 +16,21 @@
 # Meeting minutes
 | Date | Minutes | 
 |-------------|-------------|
-| 01/02/2024 | [Meeting 1](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-1) | 
+| 01/02/2024 | [Meeting 1](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-1) |
+| 08/02/2024 | [Meeting 2](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-2) |
+| 15/02/2024 | [Meeting 3](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-3) |
+| 19/02/2024 | [Extra Meeting 4](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-4) |
+| 22/02/2024 | [Meeting 5](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-5) |
+| 22/02/2024 | [Extra Meeting 6](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-6) |
+| 25/02/2024 | [Extra Meeting 7](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-7) |
+| 29/02/2024 | [Meeting 8](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-8) |
+| 07/03/2024 | [Meeting 9](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-9) |
+| 07/03/2024 | [Extra Meeting 10](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-10) |
+| 14/03/2024 | [Meeting 11](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-11) |
+| 21/03/2024 | [Meeting 12](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-12) |
+| 21/03/2024 | [Extra Meeting 13](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-13) |
+| 04/04/2024 | [Meeting 14](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-14) |
+| 11/04/2024 | [Meeting 15](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-15) |
+| 18/04/2024 | [Meeting 16](https://github.com/Arquisoft/wiq_en3a/wiki/Meeting-16) |
+
 
