@@ -1,5 +1,8 @@
 # Welcome to the wiq_en3a wiki!
 
+![image](https://github.com/Arquisoft/wiq_en3a/assets/87928858/d6b92de6-23fb-459c-8cb8-ca05b9eff8c7)
+
+
 # Team developers:
 
 | Developers | UOs | Github accounts |
